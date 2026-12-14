@@ -14,7 +14,7 @@ in physics and gets up by itself after a fall (a [SuperMimic](https://supermimic
 through a differentiable world model, built on [Uni-SuperMimic](https://github.com/Motphys/Uni-SuperMimic)).
 
 This repository releases the **controller**: its checkpoint and the code to run it in simulation (MuJoCo, CPU). It
-tracks any G1 motion in the format below. The generator is not released yet. Real-robot deployment and training code
+tracks any G1 motion in the format below. **The generator is coming soon.** Real-robot deployment and training code
 are not part of this release.
 
 ## Contents
