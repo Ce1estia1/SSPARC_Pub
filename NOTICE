@@ -1,0 +1,10 @@
+SSPARC
+Copyright 2026 The SSPARC authors
+
+This repository is licensed under the Apache License 2.0 (LICENSE), except for the third-party parts below, which
+keep their own licenses:
+
+- src/controller/unisupermimic/: derived from Uni-SuperMimic (Apache-2.0); see src/controller/LICENSE,
+  src/controller/NOTICE, src/controller/LICENSES/ and src/controller/UPSTREAM.md.
+- src/controller/unisupermimic/assets/robots/g1/: the Unitree G1 meshes by Unitree Robotics (BSD-3-Clause,
+  src/controller/unisupermimic/assets/robots/g1/LICENSE).
