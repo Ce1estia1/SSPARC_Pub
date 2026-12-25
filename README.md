@@ -4,6 +4,8 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.39819-b31b1b.svg)](https://arxiv.org/abs/2612.39819)
 [![Project Page](https://img.shields.io/badge/Project-Page-2ea44f.svg)](https://rcl-robotics.github.io/ssparc-project/)
+[![YouTube](https://img.shields.io/badge/YouTube-Video-red.svg?logo=youtube)](https://www.youtube.com/watch?v=NiOLzkiQhLA)
+[![Bilibili](https://img.shields.io/badge/Bilibili-Video-00A1D6.svg?logo=bilibili&logoColor=white)](https://www.bilibili.com/video/BV1mDSgzQErv/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 </div>
