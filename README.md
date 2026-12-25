@@ -2,6 +2,7 @@
 
 # SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.39819-b31b1b.svg)](https://arxiv.org/abs/2612.39819)
 [![Project Page](https://img.shields.io/badge/Project-Page-2ea44f.svg)](https://rcl-robotics.github.io/ssparc-project/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
@@ -93,6 +94,20 @@ from tracker import Tracker, load_motion
 
 reference = load_motion("examples/motions/dance.npy")   # qpos [T, 36], 30 fps; also .npz / .csv (fps=..., quat=...)
 result = Tracker().track([reference])[0]                # robot qpos (qpos30, qpos50), fell_at_s, hi_mpjpe_mm, mpjpe_mm
+```
+
+## Citation
+
+```bibtex
+@misc{sun2026ssparc,
+  title={SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller},
+  author={Jinyi Sun and Zuxing Lu and Yangsong Zhang and Han Zhou and Kangjie Ye and Ivan Laptev and Xingxing Zuo},
+  year={2026},
+  eprint={2612.39819},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2612.39819}
+}
 ```
 
 ## Acknowledgements and licenses
